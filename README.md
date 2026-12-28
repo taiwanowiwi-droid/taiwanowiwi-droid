@@ -30,7 +30,7 @@ I'm a **Software Engineering (TKJ)** student at **SMKN 1 WONOREJO PASURUAN**, ba
 - 🎨 **Also:** practising web design, spacing, type and layout
 - 🤲 **Tahfidz Scholarship Awardee** at SMKN 1 WONOREJO Pasuruan
 - 🤝 **Open to:** beginner-friendly coding projects, educational platforms and website / web design collaboration
-- 💬 **Ask me about:** chess strategy, Python basics, HTML/CSS, or Arabic vocabulary
+- 💬 **Ask me about:** chess strategy, Python basics, HTML/CSS, or indonesian vocabulary
 
 ---
 
