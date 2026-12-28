@@ -67,8 +67,8 @@ I'm a **Software Engineering (TKJ)** student at **SMKN 1 WONOREJO PASURUAN **, b
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/radityamusyaffaurdha/radityamusyaffaurdha/output/github-snake-dark.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/radityamusyaffaurdha/radityamusyaffaurdha/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andikasaputraklau/andikasaputraklau/output/github-snake-dark.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/andikasaputraklau/andikasaputraklau/output/github-snake.svg" />
   </picture>
 </div>
 
@@ -77,13 +77,13 @@ I'm a **Software Engineering (TKJ)** student at **SMKN 1 WONOREJO PASURUAN **, b
 <h3 align="center">🌐 Connect with Me</h3>
 
 <div align="center">
-  <a href="https://github.com/radityamusyaffaurdha" target="_blank">
+  <a href="https://github.com/andikasaputraklau" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="mailto:radhityaurdha@gmail.com" target="_blank">
+  <a href="mailto:taiwanowiwi@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://www.linkedin.com/in/raditya-musyaffa-urdha-312255423/" target="_blank">
+  <a href="https://www.linkedin.com/in/andika-saputra-klau-312255423/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.instagram.com/radityaurrd/" target="_blank">
