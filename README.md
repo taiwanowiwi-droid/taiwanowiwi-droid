@@ -37,11 +37,8 @@ I'm a **Software Engineering (TKJ)** student at **SMKN 1 WONOREJO PASURUAN **, b
 
 | Project | What it is |
 |---|---|
-| [**Warung Kelontong Bu Ketut**](https://warungkelontongbuketut.netlify.app/) | Landing page for a neighbourhood grocery, with gallery, map and WhatsApp contact |
-| [**SMP Muhammadiyah 7 Yogyakarta**](https://smpmuh7yogyakarta.vercel.app/) | Multi-section school website: profile, programmes, extracurriculars, admissions info |
-| [**ARCALENS**](https://websitejualkamera.vercel.app) | Storefront concept for premium photography and videography gear |
-| [**La Merelle Restaurant**](https://lamerellerestorant.vercel.app) | Fine-dining restaurant concept with menu, gallery and reservation form |
-| [**Dessert Box ID**](https://webdesertbox.vercel.app) | Product site concept for a dessert-box shop |
+| [**NETVERSE**](https://github.com/taiwanowiwi-droid/NETVERSE) | Landing page belom ada karna masipembuatan belajar |
+| [**coding biodata diri**](https://github.com/taiwanowiwi-droid/codingBiodata.diri) | coding ngasal |
 
 > 🔗 **Portfolio:** add your portfolio link here once it's deployed, for example `https://your-portfolio.vercel.app`
 
