@@ -1,16 +1,18 @@
-## Hi there 👋
 
-<!--
-**taiwanowiwi-droid/taiwanowiwi-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# 📊 GitHub Statistics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=taiwanowiwi-droid&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=taiwanowiwi-droid&layout=compact&theme=tokyonight&langs_count=6"/>
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=taiwanowiwi-droidtaiwanowiwi-droid&theme=tokyonight&hide_border=false" width="90%"/>
+
+<br><br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=taiwanowiwi-droid&theme=tokyo-night&area=true&hide_border=false" width="100%"/>
+
+</div>
