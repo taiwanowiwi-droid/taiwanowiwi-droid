@@ -92,11 +92,40 @@ I enjoy learning technology, building websites, and exploring programming throug
 
 ## 🐍 Purple Contribution Snake
 
-<div align="center">
 
-<img src="https://raw.githubusercontent.com/taiwanowiwi-droid/taiwanowiwi-droid/output/github-snake-purple.svg" width="100%" alt="Purple Contribution Snake"/>
+name: Generate Purple Snake
 
-</div>
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Generate Purple Contribution Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: taiwanowiwi-droid
+          outputs: |
+            dist/github-snake-purple.svg?color_snake=%23A855F7&color_dots=%230D1117,%232E1065,%235B21B6,%238B5CF6,%23C4B5FD
+
+      - name: Publish Snake
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
 
 ---
 
