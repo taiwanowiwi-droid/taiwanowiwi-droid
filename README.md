@@ -1,87 +1,106 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:17153B,50:6C3BAA,100:9B5DE5&height=190&section=header&text=Andika%20Saputra%20Klau&fontSize=35&fontColor=ffffff&fontAlignY=38&desc=TKJ%20Student%20%7C%20Web%20Developer&descAlignY=58&animation=fadeIn"/>
+<img width="100%" alt="Andika Saputra Klau, Software Engineering Student and Web Builder" src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=220&section=header&text=Andika%20Musyaffa%20Urdha&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student%20%7C%20Web%20Builder&descAlignY=58&descSize=18" />
 
-### 👋 HELLO, WELCOME TO MY GITHUB!
+<a href="https://github.com/taiwanowiwi-droid">
+  <img alt="Typing animation: Software Engineering student, building real websites, learning JavaScript, Python and C++" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=0891B2&center=true&vCenter=true&width=800&lines=Software+Engineering+Student+it+SMKN+1+WONOREJO+PASURUAN;Building+real+websites%2C+one+project+at+a+time;Learning+JavaScript%6C+Python+%26+C%2B%2B;Never+Stop+Learning+%F0%9F%9A%80" />
+</a>
 
-*Building projects, learning technology, and creating something new.*
+<br>
+
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=andikasaputraklau&label=Profile+Views&color=4F46E5&style=for-the-badge" />
+
+<p>
+  <a href="#-about-me">About</a> ·
+  <a href="#-projects-ive-built">Projects</a> ·
+  <a href="#-tech-stack">Stack</a> ·
+  <a href="#-connect-with-me">Contact</a>
+</p>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-- 👤 Name: **Andika Saputra Klau**
-- 💻 Focus: Web Development & Technology
-- 🎓 Major: Teknik Komputer dan Jaringan
-- 🚀 Learning: HTML, CSS, JavaScript, Python
-- 🎨 Editor: Sublime Text
-- 🔧 Tools: Git & GitHub
+I'm a **Software Engineering (TKJ)** student at **SMKN 1 WONOREJO PASURUAN **, based in jAWA TIMUR, Indonesia. I learn by building real websites for real subjects, and I care about clean layouts and typography as much as the code behind them.
+
+- 🔭 **Now:** strengthening my fundamentals in **JavaScript**, **C++** and **Python**
+- 🎨 **Also:** practising web design, spacing, type and layout
+- 🤲 **Tahfidz Scholarship Awardee** at SMK Muhammadiyah 1 Yogyakarta
+- 🤝 **Open to:** beginner-friendly coding projects, educational platforms and website / web design collaboration
+- 💬 **Ask me about:** chess strategy, Python basics, HTML/CSS, or Arabic vocabulary
 
 ---
 
-## 🚀 Projects I've Built
+## 🌐 Projects I've Built
 
-| Project | Description |
+| Project | What it is |
 |---|---|
-| 🌐 Neverst | Web project and development |
-| 💻 Web Kelas TKJ One | Website kelas TKJ |
-| 📚 TKJ Equipment | Katalog peralatan TKJ |
+| [**Warung Kelontong Bu Ketut**](https://warungkelontongbuketut.netlify.app/) | Landing page for a neighbourhood grocery, with gallery, map and WhatsApp contact |
+| [**SMP Muhammadiyah 7 Yogyakarta**](https://smpmuh7yogyakarta.vercel.app/) | Multi-section school website: profile, programmes, extracurriculars, admissions info |
+| [**ARCALENS**](https://websitejualkamera.vercel.app) | Storefront concept for premium photography and videography gear |
+| [**La Merelle Restaurant**](https://lamerellerestorant.vercel.app) | Fine-dining restaurant concept with menu, gallery and reservation form |
+| [**Dessert Box ID**](https://webdesertbox.vercel.app) | Product site concept for a dessert-box shop |
+
+> 🔗 **Portfolio:** add your portfolio link here once it's deployed, for example `https://your-portfolio.vercel.app`
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Sublime%20Text-FF9800?style=for-the-badge&logo=sublimetext&logoColor=white"/>
-
+  <img alt="Python, HTML, CSS, JavaScript, C++, Git, GitHub, VS Code" src="https://skillicons.dev/icons?i=python,html,css,js,cpp,git,github,vscode" />
 </div>
+
+<sub>Still learning: JavaScript and C++ are early-stage for me, and I'm improving them through real projects and practice.</sub>
 
 ---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
+  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=radityamusyaffaurdha&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=radityamusyaffaurdha&layout=compact&theme=tokyonight&hide_border=true" />
+  <br><br>
+  <img height="170" alt="Contribution streak" src="https://streak-stats.demolab.com/?user=radityamusyaffaurdha&theme=tokyonight&hide_border=true" />
+</div>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=taiwanowiwi-droid&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+<br>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=taiwanowiwi-droid&layout=compact&theme=tokyonight&langs_count=6"/>
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=taiwanowiwi-droid&theme=tokyonight&hide_border=false" width="90%"/>
-
-<br><br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=taiwanowiwi-droid&theme=tokyo-night&area=true&hide_border=true" width="100%"/>
-
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/radityamusyaffaurdha/radityamusyaffaurdha/output/github-snake-dark.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/radityamusyaffaurdha/radityamusyaffaurdha/output/github-snake.svg" />
+  </picture>
 </div>
 
 ---
 
-## 🐍 Purple Contribution Snake
+<h3 align="center">🌐 Connect with Me</h3>
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/taiwanowiwi-droid/taiwanowiwi-droid/output/github-snake-purple.svg" width="100%" alt="Purple GitHub Contribution Snake"/>
-
+  <a href="https://github.com/radityamusyaffaurdha" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:radhityaurdha@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/raditya-musyaffa-urdha-312255423/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/radityaurrd/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://x.com/sarhcameronn" target="_blank">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
 </div>
 
 ---
 
 <div align="center">
-
-### 💜 THANK YOU FOR VISITING MY PROFILE!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:9B5DE5,50:6C3BAA,100:17153B&height=100&section=footer"/>
-
+  <h3>💬 Favorite Quote</h3>
+  <p><i>"take a risk broo"</i> 🔥</p>
+  <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,100:4F46E5&height=100&section=footer" />
 </div>
